@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>531 x 365 Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>5-3-1 Program</h1>
+</header>
+
+<main class="content-grid">
+
+<!-- =========================
+     TRAINING MAX SECTION
+========================= -->
+<section id="calc-section">
+
+    <div class="percentage-selector">
+        <label for="tm-percentage">Choose Training Max %:</label>
+        <select id="tm-percentage">
+            <option value="0.90">90%</option>
+            <option value="0.85">85%</option>
+        </select>
+    </div>
+
+    <h2>Compound Training Maxes</h2>
+    <div class="tm-card-container">
+
+        <div class="tm-card">
+            <h3>OHP</h3>
+            <input type="number" id="ohp" placeholder="OHP 1RM">
+        </div>
+
+        <div class="tm-card">
+            <h3>Squat</h3>
+            <input type="number" id="squat" placeholder="Squat 1RM">
+        </div>
+
+        <div class="tm-card">
+            <h3>Bench</h3>
+            <input type="number" id="bench" placeholder="Bench 1RM">
+        </div>
+
+        <div class="tm-card">
+            <h3>Deadlift</h3>
+            <input type="number" id="deadlift" placeholder="Deadlift 1RM">
+        </div>
+
+    </div>
+
+    <h2>Accessory Training Maxes</h2>
+    <div class="tm-card-container">
+        <div class="tm-card">
+            <h3>OHP Accessories</h3>
+            <input type="number" id="dips" placeholder="Weighted Dips">
+            <input type="number" id="chest-flys" placeholder="Chest Flys">
+            <input type="number" id="reverse-flys" placeholder="Reverse Flys">
+            <input type="number" id="ohp-rows" placeholder="Rows">
+        </div>
+
+        <div class="tm-card">
+            <h3>Squat Accessories</h3>
+            <input type="number" id="split-squats" placeholder="Split Squats">
+            <input type="number" id="back-extensions" placeholder="Back Extensions">
+            <input type="number" id="squat-lats" placeholder="Lat Pulldowns">
+        </div>
+
+        <div class="tm-card">
+            <h3>Bench Accessories</h3>
+            <input type="number" id="bench-rows" placeholder="Rows">
+            <input type="number" id="lateral-raises" placeholder="Lateral Raises">
+            <input type="number" id="close-grip" placeholder="Close Grip Bench">
+        </div>
+
+        <div class="tm-card">
+            <h3>Deadlift Accessories</h3>
+            <input type="number" id="deadlift-lats" placeholder="weighted pull-ups">
+            <input type="number" id="shrugs" placeholder="Shrugs">
+            <input type="number" id="leg-extensions" placeholder="Leg Extensions">
+            <input type="number" id="leg-curls" placeholder="Leg Curls">
+        </div>
+    </div>
+    
+
+    <button id="save-program" class="btn-accept btn">Save Program</button>
+
+</section>
+
+<!-- =========================
+     CURRENT WORKOUT
+========================= -->
+<section id="current-workout-section">
+    <h2>Current Workout</h2>
+    <div id="current-workout"></div>
+    <button id="complete-workout" class="btn-accept btn">Complete Workout</button>
+</section>
+
+<!-- =========================
+     FUTURE WORKOUTS
+========================= -->
+<section id="future-workout-section">
+    <h2>Future Workouts</h2>
+    <div id="future-workout"></div>
+</section>
+
+<!-- =========================
+     HISTORY
+========================= -->
+<section id="completed-workout-section">
+    <h2>Completed Workouts</h2>
+</section>
+
+<button id="reset-data" class="btn-reject btn">
+    Reset All Data
+</button>
+
+</main>
+
+<footer>
+    <p>By Jake Styles</p>
+</footer>
+
+</body>
+</html>
